@@ -1,0 +1,14 @@
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\obj\Debug\net10.0\OOPInheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\obj\Debug\net10.0\OOPInheritance.AssemblyInfoInputs.cache
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\obj\Debug\net10.0\OOPInheritance.AssemblyInfo.cs
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\obj\Debug\net10.0\OOPInheritance.csproj.CoreCompileInputs.cache
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\bin\Debug\net10.0\OOPInheritance.exe
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\bin\Debug\net10.0\OOPInheritance.deps.json
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\bin\Debug\net10.0\OOPInheritance.runtimeconfig.json
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\bin\Debug\net10.0\OOPInheritance.dll
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\bin\Debug\net10.0\OOPInheritance.pdb
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\obj\Debug\net10.0\OOPInheritance.dll
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\obj\Debug\net10.0\refint\OOPInheritance.dll
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\obj\Debug\net10.0\OOPInheritance.pdb
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\obj\Debug\net10.0\OOPInheritance.genruntimeconfig.cache
+C:\Users\notebook\OneDrive\Рабочий стол\PDP-online\OOP inheritance\OOPInheritance\obj\Debug\net10.0\ref\OOPInheritance.dll
